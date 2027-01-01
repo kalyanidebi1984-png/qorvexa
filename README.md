@@ -56,3 +56,14 @@ This repository provides public information about QORVEXA. It does not contain t
 
 **QORVEXA — Intelligence meets creativity.**
 
+
+
+## Creator
+
+QORVEXA was created with a vision to bring intelligence, productivity and creativity together.
+
+**Founded & Created by [Anwesha Dash]**
+
+---
+
+**QORVEXA — Intelligence meets creativity.**
