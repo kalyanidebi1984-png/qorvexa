@@ -54,7 +54,7 @@ This repository provides public information about QORVEXA. It does not contain t
 
 ---
 
-**QORVEXA — Intelligence meets creativity.**
+
 
 
 
