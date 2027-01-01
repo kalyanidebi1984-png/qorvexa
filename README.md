@@ -62,7 +62,7 @@ This repository provides public information about QORVEXA. It does not contain t
 
 QORVEXA was created with a vision to bring intelligence, productivity and creativity together.
 
-**Founded & Created by [Anwesha Dash]**
+**Founded & Created by Anwesha Dash **
 
 ---
 
