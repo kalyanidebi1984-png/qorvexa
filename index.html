@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+
+  <title>QORVEXA — AI Assistant & Creative Studio</title>
+  <meta name="description" content="Discover QORVEXA, an AI assistant and creative studio for intelligent conversations, voice, research and productivity.">
+
+  <link rel="canonical" href="https://kalyanidebi1984-png.github.io/qorvexa/">
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b14;
+      --surface: #101625;
+      --text: #f5f7ff;
+      --muted: #a3aec2;
+      --blue: #7799ff;
+      --violet: #a58aff;
+      --border: rgba(255,255,255,.10);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(ellipse at 50% 0%, #19284a 0%, transparent 48%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 23px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      font-size: 20px;
+    }
+
+    .mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #7799ff, #9b72e9);
+      color: white;
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .nav-link {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .nav-link:hover { color: white; }
+
+    .hero {
+      text-align: center;
+      padding: 112px 0 100px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 7px 16px;
+      border: 1px solid rgba(130,155,255,.28);
+      border-radius: 50px;
+      color: #b4c5ff;
+      background: rgba(100,130,255,.08);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      margin: 26px 0 15px;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.1;
+      letter-spacing: -3px;
+    }
+
+    .gradient {
+      background: linear-gradient(100deg, #91b5ff, #b89bff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .tagline {
+      font-size: 17px;
+      color: #d3d9e9;
+      letter-spacing: 1px;
+      margin-bottom: 17px;
+    }
+
+    .intro {
+      max-width: 660px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: transform .2s, opacity .2s;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      opacity: .9;
+    }
+
+    .primary {
+      color: #080b14;
+      background: linear-gradient(110deg, #91b5ff, #b89bff);
+    }
+
+    .secondary {
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.04);
+    }
+
+    section { padding: 76px 0; }
+
+    .section-title {
+      text-align: center;
+      font-size: clamp(29px, 4vw, 40px);
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 42px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      padding: 27px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: linear-gradient(145deg, #131c2c, #0d1320);
+      transition: transform .25s, border-color .25s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(145,181,255,.45);
+    }
+
+    .card-icon {
+      font-size: 26px;
+      margin-bottom: 17px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 9px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .about {
+      max-width: 760px;
+      margin: auto;
+      padding: 38px;
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      background: rgba(255,255,255,.025);
+      text-align: center;
+    }
+
+    .about p {
+      color: var(--muted);
+      margin-top: 14px;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 65px 24px;
+      border: 1px solid rgba(145,181,255,.2);
+      border-radius: 20px;
+      background: linear-gradient(120deg, rgba(83,111,207,.12), rgba(157,113,219,.09));
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer strong { color: white; }
+
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 78px 0 65px; }
+      h1 { letter-spacing: -1.5px; }
+      section { padding: 55px 0; }
+      .about { padding: 25px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a class="brand" href="#home">
+      <span class="mark">Q</span>
+      QORVEXA
+    </a>
+    <a class="nav-link" href="#features">Explore Features ↗</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero container" id="home">
+    <span class="eyebrow">AI ASSISTANT · CREATIVE STUDIO</span>
+
+    <h1>
+      Intelligence,<br>
+      <span class="gradient">in your flow.</span>
+    </h1>
+
+    <p class="tagline">
+      Think smarter. Create better. Do more.
+    </p>
+
+    <p class="intro">
+      QORVEXA brings intelligent conversations, creative
+      tools, research and productivity into one workspace.
+      One platform. Multiple possibilities.
+    </p>
+
+    <div class="actions">
+      <a class="button primary"
+         href="https://qorvexa-1.ai.studio/">
+         Explore QORVEXA ↗
+      </a>
+      <a class="button secondary" href="#features">
+        Discover Features
+      </a>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <h2 class="section-title">More than a chatbot.</h2>
+      <p class="section-subtitle">
+        A connected workspace for thinking and creating.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-icon">✦</div>
+          <h3>AI Intelligence</h3>
+          <p>
+            AI-powered conversations, QORVEXA Fast
+            and Deep modes, and research assistance.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">◈</div>
+          <h3>Voice & Search</h3>
+          <p>
+            Live voice conversations, audio
+            transcription and web search.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">▤</div>
+          <h3>Create Studio</h3>
+          <p>
+            Tools for working with PDF, Word,
+            Excel and PowerPoint documents.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">⌘</div>
+          <h3>Data Lab</h3>
+          <p>
+            A workspace for data exploration
+            and analytical tasks.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">◎</div>
+          <h3>Decision Lab</h3>
+          <p>
+            Tools designed to help explore
+            choices and organize decisions.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">⌂</div>
+          <h3>Personal Workspace</h3>
+          <p>
+            Digital Library, Time Capsule,
+            customizable themes and more.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="about">
+        <h2 class="section-title">The vision behind QORVEXA</h2>
+        <p>
+          QORVEXA is built around a simple idea:
+          bring intelligence, productivity and creativity
+          together in a clear, connected digital workspace.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2 class="section-title">Discover what you can create.</h2>
+        <p class="section-subtitle">
+          Explore the QORVEXA experience.
+        </p>
+        <a class="button primary"
+           href="https://qorvexa-1.ai.studio/">
+           Launch QORVEXA ↗
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>QORVEXA</strong> — Intelligence meets creativity.</p>
+  <p>© 2027 QORVEXA. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
